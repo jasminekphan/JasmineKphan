@@ -3,8 +3,6 @@
 **3rd-year Linguistics Student @ Thammasat University**  
 Bridging **formal linguistics** with **practical data & AI workflows** — passionate about **Thai NLP, LLM Data Operations, Corpus Linguistics, and Language Evaluation (LQA)**.
 
-🎯 *Currently seeking a Summer 2027 Internship (May–Aug 2027) in AI Data Operations, NLP, or Applied Data.*
-
 ---
 
 ## 🛠️ Tools & Skills

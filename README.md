@@ -23,7 +23,7 @@ A linguistic geography project mapping dialectal vocabulary across river basins 
 
 
 ### 3. [Diachronic Thai Corpus Study (AntConc)](#)
-A historical corpus linguistics analysis tracking the grammaticalization of the Thai word *"ว่า"* across historical texts (`2381_udomsombat_letter.txt`, `2439_java_letter.txt`) using systematic concordance and collocation methods.
+A historical corpus linguistics analysis tracking the grammaticalization of the Thai word *"ว่า"* across historical texts using systematic concordance, N-grams, and collocation methods.
 
 ### 4. [Acoustic Phonetics Analysis (Praat)](#)
 An empirical acoustic comparison of pitch, intensity, and duration between the Thai words *"เลิศ"* and *"เริ่ด"*, demonstrating hands-on experience with **speech/acoustic data**.

@@ -17,7 +17,7 @@ Bridging **formal linguistics** with **practical data & AI workflows** — passi
 
 ## 🌟 Featured Projects
 
-### 1. [Thai Name Finder, Safe & Sound](#) *(Capstone NLP Project)*
+### 1. **[Thai Name Finder, Safe & Sound](https://github.com/jasminekphan/thai-name-finder-safe-and-sound)** *(Capstone NLP Project)*
 A **mini-RAG** system for Thai given-name recommendations paired with a **phonetic bullying-detection filter**. Combines Thai phonological awareness with Python, `pandas`, `PyThaiNLP`, and regex to go beyond simple keyword matching.
 
 ### 2. [Thai Dialect Spatial Mapping (QGIS)](#)

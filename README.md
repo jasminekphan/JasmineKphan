@@ -22,7 +22,7 @@ A **mini-RAG** system for Thai given-name recommendations paired with a **phonet
 A linguistic geography project mapping dialectal vocabulary across river basins using **4 spatial data layers** (dialect points, roads, natural isoglosses, areas preserving older lexical forms, along with **k-NN spatial interpolation**), complete with map legends and validation caveats.
 
 
-### 3. [Diachronic Thai Corpus Study (AntConc)](#)
+### 3. **[Diachronic Thai Corpus Study (AntConc)](https://github.com/jasminekphan/diachronic-thai-corpus-study)**
 A historical corpus linguistics analysis tracking the grammaticalization of the Thai word *"ว่า"* across historical texts using systematic concordance, N-grams, and collocation methods.
 
 ### 4. [Acoustic Phonetics Analysis (Praat)](#)

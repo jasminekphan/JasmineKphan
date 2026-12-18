@@ -19,7 +19,7 @@ Bridging **formal linguistics** with **practical data & AI workflows** — passi
 A **mini-RAG** system for Thai given-name recommendations paired with a **phonetic bullying-detection filter**. Combines Thai phonological awareness with Python, `pandas`, `PyThaiNLP`, and regex to go beyond simple keyword matching.
 
 ### 2. [Thai Dialect Spatial Mapping (QGIS)](https://github.com/jasminekphan/thai-dialect-spatial-mapping) #
-A linguistic geography project mapping dialectal vocabulary across river basins using **5 spatial data layers** (dialect points, roads, natural isoglosses, areas preserving older lexical forms, along with **k-NN spatial interpolation**), complete with map legends and validation caveats.
+A linguistic geography project mapping dialectal vocabulary across river basins using **4 spatial data layers** (dialect points, roads, natural isoglosses, areas preserving older lexical forms, along with **k-NN spatial interpolation**), complete with map legends and validation caveats.
 
 
 ### 3. [Diachronic Thai Corpus Study (AntConc)](#)

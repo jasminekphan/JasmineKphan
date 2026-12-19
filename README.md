@@ -24,7 +24,7 @@ A linguistic geography project mapping dialectal vocabulary across river basins 
 ### 3. **[Diachronic Thai Corpus Study (AntConc)](https://github.com/jasminekphan/diachronic-thai-corpus-study)**
 A historical corpus linguistics analysis tracking the grammaticalization of the Thai word *"ว่า"* across historical texts using systematic concordance, N-grams, and collocation methods.
 
-### **4. Korean–Thai Corporate Translation LQA Framework *(System Design — Private)***
+### **4. Korean-Thai Corporate Translation LQA Framework *(System Design — Private)***
 
 A high-level architecture and rubric-driven **LQA scoring workflow** designed to evaluate pragmatic intent and cultural alignment in Korean-to-Thai corporate document translation. *(Conceptual overview & mock workflow only; private repository—walkthrough available during interviews or upon request.)*
 

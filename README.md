@@ -16,7 +16,7 @@ Bridging **formal linguistics** with **practical data & AI workflows** — passi
 ## 🌟 Featured Projects
 
 ### 1. **[Thai Name Finder, Safe & Sound](https://github.com/jasminekphan/thai-name-finder-safe-and-sound)** *(Capstone NLP Project)*
-A **mini-RAG** system for Thai given-name recommendations paired with a **phonetic bullying-detection filter**. Combines Thai phonological awareness with Python, `pandas`, `PyThaiNLP`, and regex to go beyond simple keyword matching.
+A **mini-RAG** system for Thai given-name recommendations paired with a **phonetic bullying-detection filter**. Combines Thai and English phonological awareness with Python, `pandas`, `PyThaiNLP`, and regex to go beyond simple keyword matching.
 
 ### 2. [Thai Dialect Spatial Mapping (QGIS)](https://github.com/jasminekphan/thai-dialect-spatial-mapping) #
 A linguistic geography project mapping dialectal vocabulary across river basins using **4 spatial data layers** (dialect points, roads, natural isoglosses, areas preserving older lexical forms, along with **k-NN spatial interpolation**), complete with map legends and validation caveats.

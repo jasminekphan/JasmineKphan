@@ -37,5 +37,5 @@ A high-level architecture and rubric-driven **LQA scoring workflow** designed to
 
 ---
 
-## 📫 Connect with Me
+## 📫 Contact
 - **Email:** [jasminekphan@gmail.com]

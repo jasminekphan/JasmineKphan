@@ -33,7 +33,7 @@ A high-level architecture and rubric-driven **LQA scoring workflow** designed to
 ## 🌐 Languages
 - **Thai** (Native)
 - **English** (Intermediate)
-- **Korean** (Intermediate)
+- **Korean** (Beginner)
 
 ---
 

@@ -7,7 +7,7 @@ Bridging **formal linguistics** with **practical data & AI workflows** — passi
 
 ## 🛠️ Tools & Skills
 
-- **Programming & Data:** Python (`pandas`, `PyThaiNLP`, regex)
+- **Programming & Data:** Python (`pandas`, `PyThaiNLP`, `regex`)
 - **Linguistics & Research:** Praat (Acoustic Phonetics), AntConc (Corpus Linguistics), QGIS (Spatial Analysis), TreeForm
 - **Data Quality & Workflows:** Corpus Annotation, Rubric/LQA Evaluation Design, Documentation & Content Auditing
 
